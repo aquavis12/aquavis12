@@ -1,7 +1,7 @@
 # Hi, I'm Vishnu Rachapudi 👋
 
 **Cloud & AI Engineer at SUDO Consultants** | **AWS Community Builder** | **AP's First AWS Golden Jacket**  
-15x AWS Certified • 28 Total Certifications • Founder of **SV Technologies**
+15x AWS Certified • 28 Total Certifications 
 
 I build practical cloud infrastructure, SRE/DevSecOps automation, Terraform modules, and Agentic AI workflows—and share hands-on tutorials in **Telugu & English** on **[Vishnu Cloud AI](https://youtube.com/@vishnu-cloud-ai)**.
 
